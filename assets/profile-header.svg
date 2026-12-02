@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Monish Kumar G</title>
+  <desc id="desc">Software engineering student. Backend systems, applied machine learning, and DevOps.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1727"/><stop offset="1" stop-color="#132b36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#9fc1ce" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+  <rect x="48" y="43" width="42" height="4" rx="2" fill="url(#accent)"/>
+  <text x="105" y="51" fill="#a8c1ce" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="3">SOFTWARE ENGINEERING</text>
+  <text x="48" y="134" fill="#f1f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="59" font-weight="700" letter-spacing="-1.7">Monish Kumar G</text>
+  <text x="51" y="179" fill="#b8c8d5" font-family="Segoe UI,Arial,sans-serif" font-size="23">Building projects. Understanding systems.</text>
+  <rect x="50" y="216" width="551" height="38" rx="19" fill="#162f3c" stroke="#315465"/>
+  <text x="69" y="241" fill="#a7e6e2" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="1.1">BACKEND SYSTEMS  /  APPLIED ML  /  DEVOPS</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M819 152H865Q879 152 879 138V85Q879 70 894 70H949" stroke="#37596e" stroke-width="2"/>
+    <path d="M819 152H949" stroke="#4a8393" stroke-width="2"/>
+    <path d="M819 152H865Q879 152 879 166V219Q879 234 894 234H949" stroke="#37596e" stroke-width="2"/>
+    <path d="M993 70H1038Q1054 70 1054 86V138Q1054 152 1068 152H1104" stroke="#37596e" stroke-width="2"/>
+    <path d="M993 152H1104" stroke="#4a8393" stroke-width="2"/>
+    <path d="M993 234H1038Q1054 234 1054 218V166Q1054 152 1068 152H1104" stroke="#37596e" stroke-width="2"/>
+    <circle cx="797" cy="152" r="23" fill="#173849" stroke="#5eead4" stroke-width="2"/>
+    <rect x="949" y="48" width="44" height="44" rx="13" fill="#173044" stroke="#527a96" stroke-width="2"/>
+    <rect x="949" y="130" width="44" height="44" rx="13" fill="#163d42" stroke="#5eead4" stroke-width="2"/>
+    <rect x="949" y="212" width="44" height="44" rx="13" fill="#173044" stroke="#527a96" stroke-width="2"/>
+    <circle cx="1123" cy="152" r="19" fill="#173849" stroke="#60a5fa" stroke-width="2"/>
+    <path d="M788 152H806M797 143V161" stroke="#99f6e4" stroke-width="2"/>
+    <path d="M964 152L969 157L979 146" stroke="#99f6e4" stroke-width="2"/>
+    <path d="M964 70H978M964 76H974M964 64H978M964 234H978M964 240H974M964 228H978" stroke="#a8c1ce" stroke-width="2"/>
+    <circle cx="1123" cy="152" r="4" fill="#93c5fd" stroke="none"/>
+  </g>
+</svg>
