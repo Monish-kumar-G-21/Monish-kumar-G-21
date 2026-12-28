@@ -23,6 +23,24 @@ I'm currently strengthening my Java, system design, and DevOps skills. **Open to
 
 ## Selected work
 
+### RuleReplay · Placement notice tracker
+
+A student with a 7.8 CGPA skips a drive with an 8.0 cutoff. The recruiter lowers it to 7.5. **Can the student apply now?** RuleReplay checks the revised notice alongside the requirements that still apply from earlier versions.
+
+<a href="https://monish-kumar-g-21.github.io/RuleReplay/">
+  <img src="https://raw.githubusercontent.com/Monish-kumar-G-21/RuleReplay/main/docs/assets/desk.png" alt="RuleReplay compares two placement notices. The CGPA cutoff falls from 8.0 to 7.5 and the deadline moves from 14 to 18 January." width="100%">
+</a>
+
+- **Trace each check** to the exact notice version and line, including rules carried forward from earlier notices.
+- **Spot ambiguity** when a phrase like “no backlogs” leaves it unclear whether past arrears count.
+- **Measure the impact** with Compare profiles. In the demo, 250 of 10,100 synthetic profiles newly meet the listed criteria.
+
+The local app imports text and searchable PDFs into SQLite. An optional local model summarises the evidence. The same rule engine runs all checks with or without AI.
+
+**Built with** Python · JavaScript · SQLite · BM25 search · Ollama
+
+[Try the live demo](https://monish-kumar-g-21.github.io/RuleReplay/) · [Explore the project](https://github.com/Monish-kumar-G-21/RuleReplay) · [Architecture and tests](https://github.com/Monish-kumar-G-21/RuleReplay/blob/main/DESIGN.md) · [Real notice case study](https://github.com/Monish-kumar-G-21/RuleReplay/blob/main/examples/real-case.md)
+
 ### ChronosFlow · Distributed workflow engine
 
 A team project exploring reliable task execution across independent workers, with a live dashboard for observing failures and recovery.
@@ -54,7 +72,7 @@ A team project exploring reliable task execution across independent workers, wit
 | Area | Tools |
 | --- | --- |
 | Programming | Java, Python, R, JavaScript |
-| Backend & systems | FastAPI, PostgreSQL, Redis |
+| Backend & systems | FastAPI, PostgreSQL, SQLite, Redis |
 | Machine learning & data | TensorFlow, Keras, scikit-learn, pandas, NumPy |
 | Web | HTML, CSS, JavaScript, Streamlit |
 | Development & delivery | Git, Maven, Docker, GitHub Actions |
