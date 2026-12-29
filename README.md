@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/monish-kumar-g.png" width="100%" alt="Monish Kumar G — Software engineering, backend systems and applied AI">
+  <img src="assets/engineering-banner.svg" width="100%" alt="Monish Kumar G — Software Engineering | Full-stack development, Cloud, Applied AI | Integrated M.Tech, VIT Vellore, 2028">
 </p>
 
 <p align="center">
