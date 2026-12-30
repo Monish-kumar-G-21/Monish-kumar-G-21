@@ -64,17 +64,23 @@ The shared edition uses PostgreSQL row locks to prevent conflicting updates. The
 
 [Try the repair workflow](https://monish-kumar-g-21.github.io/CampusResolve-AI/) · [System design](https://github.com/Monish-kumar-G-21/CampusResolve-AI#how-it-works) · [Test runs](https://github.com/Monish-kumar-G-21/CampusResolve-AI/actions/workflows/verify.yml)
 
-### [LabReady AI](https://github.com/Monish-kumar-G-21/LabReady-AI) · Developer environment checks
+### [EEG-Based Epileptic Seizure Detection](https://github.com/Monish-kumar-G-21/BEED_Epileptic_Seizure_Detection) · Deep learning research
 
-A lab requires JDK 21, but the terminal finds Java 17 and another process is using port 8080. LabReady shows which checks failed and what to try next. Run the Python checker locally to inspect your machine or simulate fixes with the browser sample.
+Our team compared six neural network architectures on 8,000 EEG samples from the BEED dataset. A convolutional network paired with a bidirectional LSTM and attention achieved the highest accuracy in our four-class experiment, **90.58%**.
 
-[Try the setup check](https://monish-kumar-g-21.github.io/LabReady-AI/) · [Engineering notes](https://github.com/Monish-kumar-G-21/LabReady-AI/blob/main/DESIGN.md) · [Automated tests](https://github.com/Monish-kumar-G-21/LabReady-AI/actions/workflows/verify.yml)
+`Python` `TensorFlow` `Keras` `Jupyter`
 
-## Applied AI and document tools
+### [FoodWise AI](https://github.com/Monish-kumar-G-21/FoodWise-AI) · Meal demand forecasting
+
+How many portions should a hostel kitchen prepare for the next meal? Our hackathon prototype uses a random forest trained on 100 days of meal data to forecast demand. The dashboard flags likely shortages and suggests redistribution options when the kitchen expects a surplus.
+
+`Python` `Random Forest` `Streamlit` `Jupyter`
+
+## Developer and document tools
 
 | Project | What it does |
 | :--- | :--- |
-| [**FoodWise AI**](https://github.com/Monish-kumar-G-21/FoodWise-AI) | Forecasts meal demand with a random forest and flags potential shortages or surplus portions for hostel kitchens. Built as a hackathon prototype. |
+| [**LabReady AI**](https://github.com/Monish-kumar-G-21/LabReady-AI) | Checks local development environments for version mismatches and port conflicts. [Try the setup check](https://monish-kumar-g-21.github.io/LabReady-AI/) |
 | [**SubmitCheck AI**](https://github.com/Monish-kumar-G-21/SubmitCheck-AI) | Checks submission files for missing notebooks, broken links and conflicting results across reports and slides. [Review a sample](https://monish-kumar-g-21.github.io/SubmitCheck-AI/) |
 | [**NoticeLens AI**](https://github.com/Monish-kumar-G-21/NoticeLens-AI) | Compares dates, times and venues across announcements. Users confirm the source they trust before saving a reminder. [Compare two notices](https://monish-kumar-g-21.github.io/NoticeLens-AI/) |
 
@@ -84,7 +90,6 @@ A lab requires JDK 21, but the terminal finds Java 17 and another process is usi
 | :--- | :--- |
 | [**MetricLens**](https://github.com/Monish-kumar-G-21/MetricLens) | Connected software quality goals to measurable indicators and compared code complexity before and after refactoring. |
 | [**TanNorm**](https://github.com/Monish-kumar-G-21/TanNorm) | Tested spelling normalisation on Tamil–English comments. Raw text performed best on the full synthetic dataset, while normalisation helped with smaller samples. |
-| [**EEG classification**](https://github.com/Monish-kumar-G-21/BEED_Epileptic_Seizure_Detection) | Compared six neural network architectures across four classes using 8,000 EEG samples. |
 | [**IPL data analysis**](https://github.com/Monish-kumar-G-21/IPL-Data-Analysis-R) | Analysed 17 seasons of cricket data in R and compared three match outcome models. |
 
 ## Engineering toolkit
