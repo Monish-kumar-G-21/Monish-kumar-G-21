@@ -10,9 +10,9 @@
   <a href="https://github.com/Monish-kumar-G-21?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
-I’m Monish, a **Software Engineering student at VIT Vellore** (Integrated M.Tech, 2028). I’m looking for a **software engineering internship**.
+I’m Monish, an **Integrated M.Tech student in Software Engineering at VIT Vellore** (2028). I’m looking for a **software engineering internship** focused on backend or full-stack development.
 
-I build tools that make it easier to check what happened and why. That can mean tracing a placement decision to a specific line in a notice or following a failed job as another worker takes over.
+I work with teammates on distributed systems, developer tools and applied AI. I’m especially interested in how software handles changing requirements, conflicting evidence and failures.
 
 ## Featured projects
 
@@ -54,13 +54,36 @@ In one three-worker benchmark, **all 1,000 jobs completed** with no missing or d
 
 </details>
 
-## More team projects
+### [CampusResolve AI](https://github.com/Monish-kumar-G-21/CampusResolve-AI) · Campus maintenance
+
+Five reports about one broken projector should create one repair job. Three separate breakdowns in the same room should prompt an inspection. CampusResolve links duplicate reports, tracks recurring faults and lets students confirm a repair or reopen the case.
+
+The shared edition uses PostgreSQL row locks to prevent conflicting updates. The browser demo lets you try both roles with fictional cases.
+
+`Java 21` `Spring Boot` `React` `PostgreSQL` `FastAPI` `Redis`
+
+[Try the repair workflow](https://monish-kumar-g-21.github.io/CampusResolve-AI/) · [System design](https://github.com/Monish-kumar-G-21/CampusResolve-AI#how-it-works) · [Test runs](https://github.com/Monish-kumar-G-21/CampusResolve-AI/actions/workflows/verify.yml)
+
+### [LabReady AI](https://github.com/Monish-kumar-G-21/LabReady-AI) · Developer environment checks
+
+A lab requires JDK 21, but the terminal finds Java 17 and another process is using port 8080. LabReady shows which checks failed and what to try next. Run the Python checker locally to inspect your machine or simulate fixes with the browser sample.
+
+[Try the setup check](https://monish-kumar-g-21.github.io/LabReady-AI/) · [Engineering notes](https://github.com/Monish-kumar-G-21/LabReady-AI/blob/main/DESIGN.md) · [Automated tests](https://github.com/Monish-kumar-G-21/LabReady-AI/actions/workflows/verify.yml)
+
+## Applied AI and document tools
+
+| Project | What it does |
+| :--- | :--- |
+| [**FoodWise AI**](https://github.com/Monish-kumar-G-21/FoodWise-AI) | Forecasts meal demand with a random forest and flags potential shortages or surplus portions for hostel kitchens. Built as a hackathon prototype. |
+| [**SubmitCheck AI**](https://github.com/Monish-kumar-G-21/SubmitCheck-AI) | Checks submission files for missing notebooks, broken links and conflicting results across reports and slides. [Review a sample](https://monish-kumar-g-21.github.io/SubmitCheck-AI/) |
+| [**NoticeLens AI**](https://github.com/Monish-kumar-G-21/NoticeLens-AI) | Compares dates, times and venues across announcements. Users confirm the source they trust before saving a reminder. [Compare two notices](https://monish-kumar-g-21.github.io/NoticeLens-AI/) |
+
+## Software metrics and data science
 
 | Project | What we built or tested |
 | :--- | :--- |
 | [**MetricLens**](https://github.com/Monish-kumar-G-21/MetricLens) | Connected software quality goals to measurable indicators and compared code complexity before and after refactoring. |
 | [**TanNorm**](https://github.com/Monish-kumar-G-21/TanNorm) | Tested spelling normalisation on Tamil–English comments. Raw text performed best on the full synthetic dataset, while normalisation helped with smaller samples. |
-| [**FoodWise AI**](https://github.com/Monish-kumar-G-21/FoodWise-AI) | Built a hackathon prototype that forecasts hostel meal demand and flags likely shortages and surplus portions. |
 | [**EEG classification**](https://github.com/Monish-kumar-G-21/BEED_Epileptic_Seizure_Detection) | Compared six neural network architectures across four classes using 8,000 EEG samples. |
 | [**IPL data analysis**](https://github.com/Monish-kumar-G-21/IPL-Data-Analysis-R) | Analysed 17 seasons of cricket data in R and compared three match outcome models. |
 
