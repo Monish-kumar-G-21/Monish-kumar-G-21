@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/monish-kumar-g-6a3a1028b/"><strong>LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/monish-k-6a3a1028b/"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
   <a href="https://monish-kumar-g-21.github.io/RuleReplay/"><strong>Try RuleReplay</strong></a>
   &nbsp; · &nbsp;
