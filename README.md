@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/engineering-banner.svg" width="100%" alt="Monish Kumar G — Software Engineering | Full-stack development, Cloud, Applied AI | Integrated M.Tech, VIT Vellore, 2028">
+  <img src="assets/monish-navy-cover.png" width="100%" alt="Monish Kumar G — Software Development • Full-Stack Engineering. Designing, Developing and Delivering Software Solutions. Integrated M.Tech | VIT Vellore | 2023–2028">
 </p>
 
 <p align="center">
