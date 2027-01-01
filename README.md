@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="assets/monish-navy-cover.png" width="100%" alt="Monish Kumar G — Software Development • Full-Stack Engineering. Designing, Developing and Delivering Software Solutions. Integrated M.Tech | VIT Vellore | 2023–2028">
+  <a href="https://monish-kumar-g-21.github.io/Monish-kumar-G-21/"><img src="assets/monish-navy-cover.png" width="100%" alt="Monish Kumar G — Software Development • Full-Stack Engineering. Designing, Developing and Delivering Software Solutions. Integrated M.Tech | VIT Vellore | 2023–2028"></a>
 </p>
 
 <p align="center">
+  <a href="https://monish-kumar-g-21.github.io/Monish-kumar-G-21/"><strong>View portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/monish-kumar-g-6a3a1028b/"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
   <a href="https://monish-kumar-g-21.github.io/RuleReplay/"><strong>Try RuleReplay</strong></a>
